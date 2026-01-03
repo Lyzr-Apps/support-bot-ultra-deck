@@ -1,0 +1,58 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695905c2457887dd859f9d36",
+  "agent_purpose": "assistant",
+  "description": "Provides customer support responses by searching website knowledge base with confidence scores and suggested next steps",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "response": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "suggested_next_steps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "If you're experiencing any issues, you can reach out to our customer support team for assistance. Please let me know your preferred contact method, such as email or phone, and I'll guide you through the process or provide the relevant contact details.",
+      "sources": [],
+      "confidence": 0.8,
+      "suggested_next_steps": [
+        "Share your preferred contact method",
+        "Describe the issue you're experiencing for faster assistance"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T06:22:07Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "response": "If you're experiencing any issues, you can reach out to our customer support team for assistance. Please let me know your preferred contact method, such as email or phone, and I'll guide you through the process or provide the relevant contact details.",
+      "sources": [],
+      "confidence": 0.8,
+      "suggested_next_steps": [
+        "Share your preferred contact method",
+        "Describe the issue you're experiencing for faster assistance"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T06:22:07Z"
+    }
+  },
+  "test_timestamp": "2026-01-03T12:04:46.510858",
+  "test_passed": true
+}

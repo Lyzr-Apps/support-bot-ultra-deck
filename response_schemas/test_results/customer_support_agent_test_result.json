@@ -1,0 +1,26 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695905c2457887dd859f9d36",
+  "test_message": "How do I contact support if I have issues?",
+  "expected_purpose": "Customer support chatbot that answers queries using website knowledge base",
+  "timestamp": "2026-01-03T12:04:46.510066",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "response": "If you're experiencing any issues, you can reach out to our customer support team for assistance. Please let me know your preferred contact method, such as email or phone, and I'll guide you through the process or provide the relevant contact details.",
+      "sources": [],
+      "confidence": 0.8,
+      "suggested_next_steps": [
+        "Share your preferred contact method",
+        "Describe the issue you're experiencing for faster assistance"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T06:22:07Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"response\": \"If you're experiencing any issues, you can reach out to our customer support team for assistance. Please let me know your preferred contact method, such as email or phone, and I'll guide you through the process or provide the relevant contact details.\",\n    \"sources\": [],\n    \"confidence\": 0.8,\n    \"suggested_next_steps\": [\n      \"Share your preferred contact method\",\n      \"Describe the issue you're experiencing for faster assistance\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-13T06:22:07Z\"\n  }\n}"
+}
